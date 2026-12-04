@@ -64,12 +64,7 @@ More projects on my [portfolio](https://prathitdode.me).
 | **AI / ML** | LangGraph, Groq, XGBoost, Word2Vec, vector search |
 | **Tools** | Git, Docker, Linux, Neovim, Postman |
 
-## GitHub Stats
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Prathit6&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathit6&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
 
 ## Contact
 
