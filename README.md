@@ -1,75 +1,76 @@
-<h1 align="center">
-  Hi, I'm Prathit 👋  
-  <br>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0F84F7&center=true&vCenter=true&width=500&lines=Fullstack+Developer;Open+Source+Enthusiast;React+%7C+Node.js+%7C+Java;UI/UX+Lover;Tech+Explorer+%F0%9F%9A%80">
-</h1>
-
-
-
-
-
-
-### 🚀 About Me  
-💡 Passionate about **Fullstack Development** & building **scalable applications.**  
-🎯 Currently working on **modern web projects** with a focus on **UI/UX and performance.**  
-📖 Learning **Java Swing, CSS frameworks, advanced web development, and DSA with Java.**  
-🎨 Obsessed with **clean code, minimal UI, and seamless user experiences.**  
-
----
-
-### 🛠️ Tech Stack  
-
-#### **Frontend**  
-<p>
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white">
-</p>
-
-#### **Backend & Databases**  
-<p>
-  <img src="https://img.shields.io/badge/Node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white">
-  <img src="https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
-</p>
-
-#### **Languages & Tools**  
-<p>
-  <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Neovim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white">
-</p>
-
----
-
-### 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Prathit6&show_icons=true&theme=tokyonight" height="180px">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prathit6&theme=tokyonight" height="180px">
-</p>
-
----
-
-### 🌐 Connect with Me  
+<h1 align="center">Prathit Dode</h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/prathit-d-444150288/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-  <a href="https://x.com/Prathitdode" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white">
-  </a>
-  <a href="mailto:prathitdode@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
+  <b>Full-Stack Developer</b> · Building AI-powered products &amp; real-time backend systems<br/>
+  Final-year CS @ IIST Indore · Open to SDE / Backend roles
+</p>
+
+<p align="center">
+  <a href="https://prathitdode.me"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/prathit-d/"><b>LinkedIn</b></a> ·
+  <a href="https://x.com/Prathitdode"><b>X</b></a> ·
+  <a href="mailto:prathitdode@gmail.com"><b>Email</b></a> ·
+  <a href="https://prathitdode.me/Prathit_Dode_Resume.pdf"><b>Resume</b></a>
+</p>
+
+<p align="center">
+  <sub>If the main domain is down, use the mirror: <a href="https://prathit6.github.io">prathit6.github.io</a></sub>
 </p>
 
 ---
 
-💻 **Let’s build something amazing together!** 🚀  
+## About
 
+I'm a full-stack developer who cares about clean architecture, systems I can reason about completely, and shipping things that actually work.
 
+- Building **VANI.AI**, a conversational e-commerce platform that replaces search-and-filter with natural language.
+- Building **Samvad Setu**, a real-time communication platform made from scratch to understand how Discord works under the hood.
+- Research paper submitted to **IC-SIT 2026**. Qualified **GATE 2026**.
+
+## Featured Work
+
+### [VANI.AI](https://github.com/Prathit6/VANI.AI) — LLM-powered conversational e-commerce
+- LangGraph + Groq (llama-3.3-70b) agent with an XGBoost + Word2Vec intent pipeline
+- MongoDB Atlas Vector Search with hybrid classification (macro F1 = 0.955)
+- JWT auth, Socket.IO chat, Razorpay payments, seller and admin dashboards
+
+`LangGraph` `Groq` `MongoDB` `Node.js` `React` `TypeScript`  
+[Live demo](https://vani-ai-ai-powered-e-commerce-websi-sage.vercel.app) · [Source](https://github.com/Prathit6/VANI.AI)
+
+### [Samvad Setu](https://github.com/Prathit6/samvad-setu) — Real-time communication platform
+- Socket.IO + JWT auth, with Redis pub/sub for scalable messaging
+- Discord-inspired UI: channels, DMs, file uploads, typing indicators
+
+`Socket.IO` `Node.js` `Redis` `React`  
+[Source](https://github.com/Prathit6/samvad-setu)
+
+### [ChatBot](https://chatbot-g.vercel.app/) — Context-aware multi-turn conversational AI
+Task automation with conversation memory, deployed on Vercel.
+
+More projects on my [portfolio](https://prathitdode.me).
+
+## Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp,react,redux,html,css,tailwind,nodejs,express,fastapi,mongodb,postgres,mysql,redis,git,docker,linux,neovim,postman&theme=dark" alt="Tech stack" />
+</p>
+
+| | |
+|---|---|
+| **Languages** | JavaScript, TypeScript, Python, Java, C, C++ |
+| **Frontend** | React, Redux, HTML5, CSS3, Tailwind CSS |
+| **Backend** | Node.js, Express, FastAPI, Socket.IO |
+| **Databases** | MongoDB, PostgreSQL, MySQL, Redis |
+| **AI / ML** | LangGraph, Groq, XGBoost, Word2Vec, vector search |
+| **Tools** | Git, Docker, Linux, Neovim, Postman |
+
+## GitHub Stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Prathit6&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prathit6&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+## Contact
+
+Open to SDE and backend roles. Reach me by [email](mailto:prathitdode@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/prathit-d/).
